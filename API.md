@@ -1,3 +1,13 @@
+
+# **olive API Instruction**
+
+### for olive-0.0.1
+
+## campaign
+###https://*/campaigns
+
+
+
 API of olive.
 
 All operations must be authenticated user access.
@@ -7,6 +17,8 @@ Example
 <pre>
 curl -k -v -X GET -u <user>:<password> https://hostname:port/campaigns
 </pre>
+
+
 
 ## https://\<URI>/campaigns
 ### Listing campaigns
