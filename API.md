@@ -1,64 +1,89 @@
 
 # **olive API Instruction**
-
-### for olive-0.0.1
-
-## campaign
-###https://*/campaigns
-
-
-
-API of olive.
-
 All operations must be authenticated user access.
 Please note a self-signed server certificate is used.
 
+### for olive-0.0.1
+
+## Index
+### Campaign
+- [GET https://\<URI>/campaigns](#test)
+
 Example
-<pre>
-curl -k -v -X GET -u <user>:<password> https://hostname:port/campaigns
-</pre>
 
+`curl -k -v -X GET -u <user>:<password> https://hostname:port/campaigns`
 
-
-## https://\<URI>/campaigns
-### Listing campaigns
+# https://\<URI>/campaigns
+## GET https://\<URI>/campaigns
+####Description
+Listing campaigns
 Get a list of campaigns. Not deleted only.
 
-GET https://\<URI>/campaigns
-<pre>
-curl -k -v -X GET -u <user>:<password> https://hostname:port/campaigns
-</pre>
+#### Parameters
 
-### Create campaign
+#### Returns
+
+#### Example
+`curl -k -v -X GET -u <user>:<password> https://hostname:port/campaigns`
+
+####See also
+- [Back to Index](#index)
+
+## POST https://\<URI>/campaigns
+####Description
 Create a new campaign.
 
-POST https://\<URI>/campaigns
+#### Parameters
+
+#### Returns
+
+#### Example
 <pre>
-curl -k -v -X GET -u <user>:<password> https://hostname:port/campaigns
+curl -k -v -X POST -u <user>:<password> https://hostname:port/campaigns
 </pre>
 
-### Update campaigns
-Update several campaigns.
-Not supported yet.
+####See also
+- [Back to Index](#index)
 
-## https://\<URI>/campaigns/\<campaign_uuid>
-Get a specified campaign info.
+# https://\<URI>/campaigns/\<campaign_uuid>
 
+### GET https://\<URI>/campaigns/\<campaign_uuid>
+#### Description
+Get specified campaign info.
 
-## https://\<URI>/agents
+#### Parameters
 
-## https://\<URI>/agents/\<agent_id>
+#### Returns
 
-## https://\<URI>/plans
+#### Example
+<pre>
+</pre>
 
-## https://\<URI>/plans/\<plan_uuid>
+# https://\<URI>/agents
+### GET https://\<URI>/agents
+#### Description
+Get a list of agents.
 
-## https://\<URI>/dial-lists
+#### Parameters
 
-## https://\<URI>/dial-lists/\<dial-list-uuid>
+#### Returns
 
-## https://\<URI>/peers/
+#### Example
+<pre>
+</pre>
 
-## https://\<URI>/peers/\<peer_name>
+# https://\<URI>/agents/\<agent_id>
 
-## https://\<URI>/dialings
+# https://\<URI>/plans
+
+# https://\<URI>/plans/\<plan_uuid>
+
+# https://\<URI>/dial-lists
+
+# https://\<URI>/dial-lists/\<dial-list-uuid>
+
+# https://\<URI>/peers/
+
+# https://\<URI>/peers/\<peer_name>
+
+# https://\<URI>/dialings
