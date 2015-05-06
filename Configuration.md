@@ -1,3 +1,8 @@
+### addr_server
+olive server ip address.
+
+### Example
+<pre>
 {
     "addr_server_comment" : "olive ip address",
     "addr_server" : "127.0.0.1",
@@ -43,3 +48,4 @@
 
     "conf_last" : "The last line of config"
 }
+</pre>
