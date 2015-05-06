@@ -1,13 +1,52 @@
 API of olive.
 
-### Campaign
+All operations must be authenticated user access.
+Please note a self-signed server certificate is used.
 
-### Agent
+Example
+<pre>
+curl -k -v -X GET -u <user>:<password> https://hostname:port/campaigns
+</pre>
 
-### Plan
+## https://\<URI>/campaigns
+### Listing campaigns
+Get a list of campaigns. Not deleted only.
 
-### dial list
+GET https://\<URI>/campaigns
+<pre>
+curl -k -v -X GET -u <user>:<password> https://hostname:port/campaigns
+</pre>
 
-### dialling information
+### Create campaign
+Create a new campaign.
+
+POST https://\<URI>/campaigns
+<pre>
+curl -k -v -X GET -u <user>:<password> https://hostname:port/campaigns
+</pre>
+
+### Update campaigns
+Update several campaigns.
+Not supported yet.
+
+## https://\<URI>/campaigns/\<campaign_uuid>
+Get a specified campaign info.
 
 
+## https://\<URI>/agents
+
+## https://\<URI>/agents/\<agent_id>
+
+## https://\<URI>/plans
+
+## https://\<URI>/plans/\<plan_uuid>
+
+## https://\<URI>/dial-lists
+
+## https://\<URI>/dial-lists/\<dial-list-uuid>
+
+## https://\<URI>/peers/
+
+## https://\<URI>/peers/\<peer_name>
+
+## https://\<URI>/dialings
