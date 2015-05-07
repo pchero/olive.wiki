@@ -22,9 +22,17 @@ Get a list of campaigns. Not deleted only.
 #### Parameters
 
 #### Returns
+List of campaign information.
 
 #### Example
-`curl -k -v -X GET -u <user>:<password> https://hostname:port/campaigns`
+<pre>
+curl -k -X GET -u admin:1234 https://127.0.0.1:8081/campaigns
+</pre>
+
+<pre>
+{"result": 1, "message": [{"detail": "null", "create_agent_id": "admin", "name": "sample_campaign", "plan_uuid": "plan-5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56", "status": "stop", "dlma_uuid": "dl-e276d8be-a558-4546-948a-f99913a7fea2", "tm_update_status": "0000-00-00 00:00:00.000000", "tm_create": "2015-05-07 21:12:47.000000", "trunk_group": "trunkgroup-445df643-f8a6-4a08-8b11-d6ca3dff4c56", "tm_update_property": "0000-00-00 00:00:00.000000", "uuid": "camp-2a3f1370-ba40-482f-a7bb-8b88ca49d4e4", "agent_group": "agentgroup-51aaaafc-ba28-4bea-8e53-eaacdd0cd465", "status_code": 0, "delete_agent_id": "null", "update_property_agent_id": "null", "update_status_agent_id": "null", "tm_delete": "0000-00-00 00:00:00.000000"}, {"detail": "null", "create_agent_id": "admin", "name": "sample_campaign", "plan_uuid": "plan-5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56", "status": "stop", "dlma_uuid": "dl-e276d8be-a558-4546-948a-f99913a7fea2", "tm_update_status": "0000-00-00 00:00:00.000000", "tm_create": "2015-05-07 20:59:58.000000", "trunk_group": "trunkgroup-445df643-f8a6-4a08-8b11-d6ca3dff4c56", "tm_update_property": "0000-00-00 00:00:00.000000", "uuid": "camp-8e8d1ea6-1cff-4424-8929-cc71fe3d4f83", "agent_group": "agentgroup-51aaaafc-ba28-4bea-8e53-eaacdd0cd465", "status_code": 0, "delete_agent_id": "null", "update_property_agent_id": "null", "update_status_agent_id": "null", "tm_delete": "0000-00-00 00:00:00.000000"}, {"detail": "null", "create_agent_id": "admin", "name": "sample_campaign", "plan_uuid": "plan-5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56", "status": "stop", "dlma_uuid": "dl-e276d8be-a558-4546-948a-f99913a7fea2", "tm_update_status": "0000-00-00 00:00:00.000000", "tm_create": "2015-05-07 21:01:48.000000", "trunk_group": "trunkgroup-445df643-f8a6-4a08-8b11-d6ca3dff4c56", "tm_update_property": "0000-00-00 00:00:00.000000", "uuid": "camp-b8738a49-2f08-4d67-a267-b0ab83703147", "agent_group": "agentgroup-51aaaafc-ba28-4bea-8e53-eaacdd0cd465", "status_code": 0, "delete_agent_id": "null", "update_property_agent_id": "null", "update_status_agent_id": "null", "tm_delete": "0000-00-00 00:00:00.000000"}, {"detail": "null", "create_agent_id": "admin", "name": "sample_campaign", "plan_uuid": "plan-5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56", "status": "stop", "dlma_uuid": "dl-e276d8be-a558-4546-948a-f99913a7fea2", "tm_update_status": "0000-00-00 00:00:00.000000", "tm_create": "2015-05-07 21:12:36.000000", "trunk_group": "trunkgroup-445df643-f8a6-4a08-8b11-d6ca3dff4c56", "tm_update_property": "0000-00-00 00:00:00.000000", "uuid": "camp-e6fa551f-3d13-4bb2-bceb-a243bed4e787", "agent_group": "agentgroup-51aaaafc-ba28-4bea-8e53-eaacdd0cd465", "status_code": 0, "delete_agent_id": "null", "update_property_agent_id": "null", "update_status_agent_id": "null", "tm_delete": "0000-00-00 00:00:00.000000"}, {"detail": null, "create_agent_id": null, "name": "sample_campaign", "plan_uuid": "plan-5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56", "status": "start", "dlma_uuid": "dl-e276d8be-a558-4546-948a-f99913a7fea2", "tm_update_status": null, "tm_create": null, "trunk_group": "trunkgroup-445df643-f8a6-4a08-8b11-d6ca3dff4c56", "tm_update_property": null, "uuid": "campaign-8cd1d05b-ad45-434f-9fde-4de801dee1c7", "agent_group": "agentgroup-51aaaafc-ba28-4bea-8e53-eaacdd0cd465", "status_code": 0, "delete_agent_id": null, "update_property_agent_id": null, "update_status_agent_id": null, "tm_delete": null}], "timestamp": "2015-05-07T21:17:15Z"}
+</pre>
+
 
 ####See also
 - [Back to Index](#index)
@@ -36,10 +44,15 @@ Create a new campaign.
 #### Parameters
 
 #### Returns
+Created campaign information.
 
 #### Example
 <pre>
-curl -k -v -X POST -u <user>:<password> https://hostname:port/campaigns
+curl -k -X POST -u admin:1234 https://127.0.0.1:8081/campaigns -d '{"detail": null, "create_agent_id": null, "name": "sample_campaign", "plan_uuid": "plan-5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56", "status": "stop", "dlma_uuid": "dl-e276d8be-a558-4546-948a-f99913a7fea2", "tm_update_status": null, "tm_create": null, "trunk_group": "trunkgroup-445df643-f8a6-4a08-8b11-d6ca3dff4c56", "tm_update_property": null, "agent_group": "agentgroup-51aaaafc-ba28-4bea-8e53-eaacdd0cd465", "status_code": 0, "delete_agent_id": null, "update_property_agent_id": null, "update_status_agent_id": null, "tm_delete": null}'
+</pre>
+
+<pre>
+{"result": 1, "message": {"detail": "null", "create_agent_id": "admin", "name": "sample_campaign", "plan_uuid": "plan-5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56", "status": "stop", "dlma_uuid": "dl-e276d8be-a558-4546-948a-f99913a7fea2", "tm_update_status": "0000-00-00 00:00:00.000000", "tm_create": "2015-05-07 21:12:47.000000", "trunk_group": "trunkgroup-445df643-f8a6-4a08-8b11-d6ca3dff4c56", "tm_update_property": "0000-00-00 00:00:00.000000", "uuid": "camp-2a3f1370-ba40-482f-a7bb-8b88ca49d4e4", "agent_group": "agentgroup-51aaaafc-ba28-4bea-8e53-eaacdd0cd465", "status_code": 0, "delete_agent_id": "null", "update_property_agent_id": "null", "update_status_agent_id": "null", "tm_delete": "0000-00-00 00:00:00.000000"}, "timestamp": "2015-05-07T21:12:47Z"}
 </pre>
 
 ####See also
@@ -57,12 +70,35 @@ Get specified campaign info.
 
 #### Example
 <pre>
+curl -k -X GET -u admin:1234 https://127.0.0.1:8081/campaigns/camp-b8738a49-2f08-4d67-a267-b0ab83703147
 </pre>
 
-# https://\<URI>/agents
-### GET https://\<URI>/agents
+<pre>
+{"result": 1, "message": {"detail": "null", "create_agent_id": "admin", "name": "sample_campaign", "plan_uuid": "plan-5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56", "status": "stop", "dlma_uuid": "dl-e276d8be-a558-4546-948a-f99913a7fea2", "tm_update_status": "0000-00-00 00:00:00.000000", "tm_create": "2015-05-07 21:01:48.000000", "trunk_group": "trunkgroup-445df643-f8a6-4a08-8b11-d6ca3dff4c56", "tm_update_property": "0000-00-00 00:00:00.000000", "uuid": "camp-b8738a49-2f08-4d67-a267-b0ab83703147", "agent_group": "agentgroup-51aaaafc-ba28-4bea-8e53-eaacdd0cd465", "status_code": 0, "delete_agent_id": "null", "update_property_agent_id": "null", "update_status_agent_id": "null", "tm_delete": "0000-00-00 00:00:00.000000"}, "timestamp": "2015-05-07T21:19:35Z"}
+</pre>
+
+### PUT https://\<URI>/campaigns/\<campaign_uuid>
 #### Description
-Get a list of agents.
+Update specified campaign info.
+
+#### Parameters
+
+#### Returns
+Updated campaign info.
+
+#### Example
+<pre>
+curl -k -X PUT -u admin:1234 https://127.0.0.1:8081/campaigns/camp-b8738a49-2f08-4d67-a267-b0ab83703147 -d '{"detail": "Test put method."}'
+</pre>
+
+<pre>
+{"result": 1, "message": {"detail": "Test put method.", "create_agent_id": "admin", "name": "sample_campaign", "plan_uuid": "plan-5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56", "status": "stop", "dlma_uuid": "dl-e276d8be-a558-4546-948a-f99913a7fea2", "tm_update_status": "0000-00-00 00:00:00.000000", "tm_create": "2015-05-07 21:01:48.000000", "trunk_group": "trunkgroup-445df643-f8a6-4a08-8b11-d6ca3dff4c56", "tm_update_property": "2015-05-07 21:32:43.000000", "uuid": "camp-b8738a49-2f08-4d67-a267-b0ab83703147", "agent_group": "agentgroup-51aaaafc-ba28-4bea-8e53-eaacdd0cd465", "status_code": 0, "delete_agent_id": "null", "update_property_agent_id": "admin", "update_status_agent_id": "null", "tm_delete": "0000-00-00 00:00:00.000000"}, "timestamp": "2015-05-07T21:32:43Z"}
+</pre>
+
+### DELETE https://\<URI>/campaigns/\<campaign_uuid>
+#### Description
+Delete specified campaign info.
+Actually, not delete. Just set deleted timestamp.
 
 #### Parameters
 
@@ -70,6 +106,46 @@ Get a list of agents.
 
 #### Example
 <pre>
+curl -k -X DELETE -u admin:1234 https://127.0.0.1:8081/campaigns/camp-b8738a49-2f08-4d67-a267-b0ab83703147
+</pre>
+
+<pre>
+{"result": 1, "message": null, "timestamp": "2015-05-07T21:35:25Z"}
+</pre>
+
+# https://\<URI>/agents
+### POST https://\<URI>/agents
+#### Description
+Create new agent.
+
+#### Parameters
+
+#### Returns
+
+#### Example
+<pre>
+curl -k -X POST -u admin:1234 https://127.0.0.1:8081/agents -d '{"id": "sample_04", "status": "logout", "desc_admin": null, "password": "1234", "name": "Sample user", "desc_user": "Just sample user"}'
+</pre>
+
+<pre>
+{"result": 1, "message": {"id": "sample_04", "status": "logout", "desc_admin": "null", "password": "1234", "create_agent_id": "admin", "tm_delete": null, "name": "Sample user", "desc_user": "Just sample user", "update_agent_id": null, "tm_info_update": null, "tm_status_update": null, "tm_create": null}, "timestamp": "2015-05-07T22:16:22.598085493Z"}
+</pre>
+
+### GET https://\<URI>/agents
+#### Description
+List of all agents.
+
+#### Parameters
+
+#### Returns
+
+#### Example
+<pre>
+curl -k -X GET -u admin:1234 https://127.0.0.1:8081/agents
+</pre>
+
+<pre>
+{"result": 1, "message": [{"id": "admin", "status": "busy", "desc_admin": null, "password": "1234", "create_agent_id": null, "tm_delete": null, "name": null, "desc_user": null, "update_agent_id": null, "tm_info_update": null, "tm_status_update": "2015-05-05 21:32:01.000000", "tm_create": null}, {"id": "sample_01", "status": "logout", "desc_admin": "null", "password": "1234", "create_agent_id": "admin", "tm_delete": null, "name": "Sample user", "desc_user": "Just sample user", "update_agent_id": null, "tm_info_update": null, "tm_status_update": null, "tm_create": null}, {"id": "sample_02", "status": "logout", "desc_admin": "null", "password": "1234", "create_agent_id": "admin", "tm_delete": null, "name": "Sample user", "desc_user": "Just sample user", "update_agent_id": null, "tm_info_update": null, "tm_status_update": null, "tm_create": null}, {"id": "sample_03", "status": "logout", "desc_admin": "null", "password": "1234", "create_agent_id": "admin", "tm_delete": null, "name": "Sample user", "desc_user": "Just sample user", "update_agent_id": null, "tm_info_update": null, "tm_status_update": null, "tm_create": null}, {"id": "sample_04", "status": "logout", "desc_admin": "null", "password": "1234", "create_agent_id": "admin", "tm_delete": null, "name": "Sample user", "desc_user": "Just sample user", "update_agent_id": null, "tm_info_update": null, "tm_status_update": null, "tm_create": null}], "timestamp": "2015-05-07T22:18:05.817858630Z"}
 </pre>
 
 # https://\<URI>/agents/\<agent_id>
