@@ -6,11 +6,11 @@ Please note a self-signed server certificate is used.
 ### for olive-0.0.1
 
 ## Index
-### https://\<URI>/campaigns(#httpsuricampaigns)
+### [https://\<URI>/campaigns](#httpsuricampaigns)
 - [GET https://\<URI>/campaigns](#get-httpsuricampaigns)
 - [POST https://\<URI>/campaigns](#post-httpsuricampaigns)
 
-### https://\<URI>/campaigns/\<campaign_uuid>(#httpsuricampaignscampaign_uuid)
+### [https://\<URI>/campaigns/\<campaign_uuid>](#httpsuricampaignscampaign_uuid)
 
 Example
 
