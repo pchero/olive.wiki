@@ -140,3 +140,53 @@ Customer list.
     tm_update       datetime(6),   -- last update time
     tm_last_dial    datetime(6),   -- last tried dial time
 </pre>
+
+
+## Result
+<pre>
+-- campaign dial result table.
+    -- identity
+    seq                 int(10)         unsigned auto_increment,
+    chan_unique_id      varchar(255)    not null,   -- channel unique id.
+    dl_uuid             varchar(255)    not null,   -- dl uuid
+    dlma_uuid           varchar(255)    not null,   -- dial_list_ma uuid.
+    camp_uuid           varchar(255)    not null,   -- campaign uuid.
+
+    -- dial_info
+    info_camp   text    not null,   -- campaign info. json format.
+    info_plan   text    not null,   -- plan info. json format.
+    info_dl     text    not null,   -- dl info. json format.    
+    
+    -- timestamp(UTC)
+    tm_dial             datetime(6),   -- timestamp for dialing requested.
+    tm_dial_end         datetime(6),   -- timestamp for dialing ended.
+    
+    tm_redirect         datetime(6),   -- timestamp for call redirected.
+    tm_bridge           datetime(6),   -- timestamp for call bridged.
+    tm_hangup           datetime(6),   -- timestamp for call hanguped.
+    
+    tm_tr_dial          datetime(6),   -- timestamp for dialing to agent.
+    tm_tr_dial_end      datetime(6),   -- timestamp for transfer to agent.
+    tm_tr_hangup        datetime(6),   -- timestamp for agent hangup.
+
+    -- dial info
+    dial_index          int,            -- dialing number index.
+    dial_addr           varchar(255),   -- dialing address.
+    dial_trycnt         int,            -- dialing try count.
+    dial_timeout        int,            -- dialing timeout.
+    
+    -- transfer info
+    tr_trycnt          int,             -- transfer try count.
+    tr_agent_id      varchar(255),    -- transfered agent.
+    tr_chan_unique_id  varchar(255),    -- trying transfer chan unique id.
+    
+    -- dial result
+    res_dial                varchar(255),   -- dial result(answer, no_answer, ...)\n"
+    res_answer              varchar(255),   -- AMD result.(AMDSTATUS)\n"
+    res_answer_detail       varchar(255),   -- AMD result detail.(AMDCAUSE)\n"
+    res_hangup              varchar(255),   -- hangup code.\n"
+    res_hangup_detail       varchar(255),   -- hangup detail.\n"
+    res_tr_dial             varchar(255),   -- transferred dial result(answer, no_answer, ...)\n"
+    res_tr_hangup           varchar(255),   -- hangup code.\n"
+    res_tr_hangup_detail    varchar(255),   -- hangup detail.\n"
+</pre>
