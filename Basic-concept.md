@@ -7,6 +7,8 @@
 - [Result](#result)
 
 ## Concept
+To makes call, olive need 3 resources.
+Agent, Dial list, Plan.
 ![Basic concept](http://pchero21.com/wp-content/uploads/2015/05/olive_concept.png)
 
 ## Campaign
