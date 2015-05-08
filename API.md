@@ -24,6 +24,14 @@ Please note a self-signed server certificate is used.
 - [POST https://\<URI>/agents/\<agent_id>](#post-httpsuriagentsagent_id)
 - [DELETE https://\<URI>/agents/\<agent_id>](#delete-httpsuriagentsagent_id)
 
+### [Plan](#httpsuriplans)
+
+### [SpecifiedPlan](#httpsuriplansplan_uuid)
+
+### [Dial-lists](#httpuridial_lists)
+
+### [Specified Dial-lists](#httpuridial_listsdial_list_uuid)
+
 
 Example
 
