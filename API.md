@@ -9,8 +9,8 @@ Please note a self-signed server certificate is used.
 ### [Campaiagn](httpsuricampaigns)
 - [GET https://\<URI>/campaigns](#get-httpsuricampaigns)
 - [POST https://\<URI>/campaigns](#post-httpsuricampaigns)
-
 ### [Specified Campaign](#httpsuricampaignscampaign_uuid)
+- [GET https://\<URI>/campaigns](#get-httpsuricampaignscampaign_uuid)
 
 Example
 
