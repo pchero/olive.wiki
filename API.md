@@ -25,14 +25,22 @@ Please note a self-signed server certificate is used.
 - [DELETE https://\<URI>/agents/\<agent_id>](#delete-httpsuriagentsagent_id)
 
 ### [Plan](#httpsuriplans)
-- [GET https://\<URI>/plans/\<plan_uuid>](#get-httpsuriplansplans_uuid)
-- [POST https://\<URI>/plans/\<plan_uuid>](#post-httpsuriplansplans_uuid)
+- [GET https://\<URI>/plans](#get-httpsuriplans)
+- [POST https://\<URI>/plans](#post-httpsuriplans)
 
 ### [SpecifiedPlan](#httpsuriplansplan_uuid)
+- [GET https://\<URI>/plans/\<plan_uuid>](#get-httpsuriplansplan_uuid)
+- [POST https://\<URI>/plans/\<plan_uuid>](#post-httpsuriplansplan_uuid)
+- [DELETE https://\<URI>/plans/\<plan_uuid>](#delete-httpsuriplansplan_uuid)
 
 ### [Dial-lists](#httpsuridial-lists)
+- [GET https://\<URI>/dial-lists](#get-httpsuridial-lists)
+- [POST https://\<URI>/dial-lists](#post-httpsuridial-lists)
 
 ### [Specified Dial-lists](#httpsuridial-listsdial_list_uuid)
+- [GET https://\<URI>/dial-lists/\<dial_list_uuid>](#get-httpsuridial-listsdial_list_uuid)
+- [POST https://\<URI>/dial-lists/\<dial_list_uuid>](#post-httpsuridial-listsdial_list_uuid)
+- [DELETE https://\<URI>/dial-lists/\<dial_list_uuid>](#delete-httpsuridial-listsdial_list_uuid)
 
 ### [Dial info](#httpsuridial-listsdial_list_uuiddl_uuid)
 
