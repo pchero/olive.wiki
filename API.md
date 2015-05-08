@@ -149,17 +149,232 @@ curl -k -X GET -u admin:1234 https://127.0.0.1:8081/agents
 </pre>
 
 # https://\<URI>/agents/\<agent_id>
+### GET https://\<URI>/agents/\<agent_id>
+#### Description
+Get specified agent info.
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### PUT https://\<URI>/agents/\<agent_id>
+#### Description
+Update specified agent info.
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### DELETE https://\<URI>/agents/\<agent_id>
+#### Description
+Delete specified agent info.
+
+#### Parameters
+
+#### Returns
+
+#### Example
 
 # https://\<URI>/plans
+### GET https://\<URI>/plans
+#### Description
+Get list of all plans.
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### POST https://\<URI>/plans
+#### Description
+Create new plan.
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
 
 # https://\<URI>/plans/\<plan_uuid>
+### GET https://\<URI>/plans/\<plan_uuid>
+#### Description
+Get specified plan info
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### PUT https://\<URI>/plans/\<plan_uuid>
+#### Description
+Update specified plan info
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### DELETE https://\<URI>/plans/\<plan_uuid>
+#### Description
+Delete specified plan info
+
+#### Parameters
+
+#### Returns
+
+#### Example
 
 # https://\<URI>/dial-lists
+### GET https://\<URI>/dial-lists
+#### Description
+Get list all of dial-lists.
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### POST https://\<URI>/dial-lists
+#### Description
+Create new dial-lists.
+
+#### Parameters
+
+#### Returns
+
+#### Example
 
 # https://\<URI>/dial-lists/\<dial-list-uuid>
+### GET https://\<URI>/dial-lists/\<dial-list-uuid>
+#### Description
+Get all dial-list of dial-lists.
 
-# https://\<URI>/peers/
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### POST https://\<URI>/dial-lists/\<dial-list-uuid>
+#### Description
+Create(Add) new dial-list
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### DELETE https://\<URI>/dial-lists/\<dial-list-uuid>
+#### Description
+Delete dial-list
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+# https://\<URI>/dial-lists/\<dial-list-uuid>/\<dl-uuid>
+### GET https://\<URI>/dial-lists/\<dial-list-uuid>/\<dl-uuid>
+#### Description
+Get dl(dial info) info
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### DELETE https://\<URI>/dial-lists/\<dial-list-uuid>/\<dl-uuid>
+#### Description
+Delete dl(dial info) info
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### PUT https://\<URI>/dial-lists/\<dial-list-uuid>/\<dl-uuid>
+#### Description
+Update dl(dial info) info
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+
+# https://\<URI>/peers
+### GET https://\<URI>/peers
+#### Description
+Get list of all peers.
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### POST https://\<URI>/peers
+#### Description
+Create new peer.
+
+#### Parameters
+
+#### Returns
+
+#### Example
 
 # https://\<URI>/peers/\<peer_name>
+### GET https://\<URI>/peers/\<peer_name>
+#### Description
+Get detail peer info.
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### PUT https://\<URI>/peers/\<peer_name>
+#### Description
+Update peer info.
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+### DELETE https://\<URI>/peers/\<peer_name>
+#### Description
+Delete detail peer info.
+
+#### Parameters
+
+#### Returns
+
+#### Example
 
 # https://\<URI>/dialings
+### GET https://\<URI>/dialings
+#### Description
+Get list of dialing.
+
+#### Parameters
+
+#### Returns
+
+#### Example
