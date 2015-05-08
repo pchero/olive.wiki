@@ -28,9 +28,9 @@ Please note a self-signed server certificate is used.
 
 ### [SpecifiedPlan](#httpsuriplansplan_uuid)
 
-### [Dial-lists](#httpuridial_lists)
+### [Dial-lists](#httpsuridial-lists)
 
-### [Specified Dial-lists](#httpuridial_listsdial_list_uuid)
+### [Specified Dial-lists](#httpuridial-listsdial_list_uuid)
 
 
 Example
