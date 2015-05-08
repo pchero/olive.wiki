@@ -12,7 +12,7 @@ Please note a self-signed server certificate is used.
 
 ### [Specified Campaign](#httpsuricampaignscampaign_uuid)
 - [GET https://\<URI>/campaigns](#get-httpsuricampaignscampaign_uuid)
-- [POST https://\<URI>/campaigns](#post-httpsuricampaignscampaign_uuid)
+- [PUT https://\<URI>/campaigns](#put-httpsuricampaignscampaign_uuid)
 - [DELETE https://\<URI>/campaigns](#delete-httpsuricampaignscampaign_uuid)
 
 ### [Agent](#httpsuriagents)
@@ -21,7 +21,7 @@ Please note a self-signed server certificate is used.
 
 ### [Specified Agent](#httpsuriagentsagent_id)
 - [GET https://\<URI>/agents/\<agent_id>](#get-httpsuriagentsagent_id)
-- [POST https://\<URI>/agents/\<agent_id>](#post-httpsuriagentsagent_id)
+- [PUT https://\<URI>/agents/\<agent_id>](#put-httpsuriagentsagent_id)
 - [DELETE https://\<URI>/agents/\<agent_id>](#delete-httpsuriagentsagent_id)
 
 ### [Plan](#httpsuriplans)
@@ -30,7 +30,7 @@ Please note a self-signed server certificate is used.
 
 ### [SpecifiedPlan](#httpsuriplansplan_uuid)
 - [GET https://\<URI>/plans/\<plan_uuid>](#get-httpsuriplansplan_uuid)
-- [POST https://\<URI>/plans/\<plan_uuid>](#post-httpsuriplansplan_uuid)
+- [PUT https://\<URI>/plans/\<plan_uuid>](#put-httpsuriplansplan_uuid)
 - [DELETE https://\<URI>/plans/\<plan_uuid>](#delete-httpsuriplansplan_uuid)
 
 ### [Dial-lists](#httpsuridial-lists)
@@ -40,11 +40,12 @@ Please note a self-signed server certificate is used.
 ### [Specified Dial-lists](#httpsuridial-listsdial_list_uuid)
 - [GET https://\<URI>/dial-lists/\<dial_list_uuid>](#get-httpsuridial-listsdial_list_uuid)
 - [POST https://\<URI>/dial-lists/\<dial_list_uuid>](#post-httpsuridial-listsdial_list_uuid)
+- [PUT https://\<URI>/dial-lists/\<dial_list_uuid>](#put-httpsuridial-listsdial_list_uuid)
 - [DELETE https://\<URI>/dial-lists/\<dial_list_uuid>](#delete-httpsuridial-listsdial_list_uuid)
 
 ### [Dial info](#httpsuridial-listsdial_list_uuiddl_uuid)
 - [GET https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>](#get-httpsuridial-listsdial_list_uuiddl_uuid)
-- [POST https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>](#post-httpsuridial-listsdial_list_uuiddl_uuid)
+- [PUT https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>](#put-httpsuridial-listsdial_list_uuiddl_uuid)
 - [DELETE https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>](#delete-httpsuridial-listsdial_list_uuiddl_uuid)
 
 ### [Peer](#httpsuripeers)
@@ -53,7 +54,7 @@ Please note a self-signed server certificate is used.
 
 ### [Specified peer](#httpsuripeerspeer_name)
 - [GET https://\<URI>/peers/\<peer_name>](#get-httpsuripeerspeer_name)
-- [POST https://\<URI>/peers/\<peer_name>](#post-httpsuripeerspeer_name)
+- [PUT https://\<URI>/peers/\<peer_name>](#put-httpsuripeerspeer_name)
 - [DELETE https://\<URI>/peers/\<peer_name>](#delete-httpsuripeerspeer_name)
 
 ### [Dialing](#httpsuridialings)
