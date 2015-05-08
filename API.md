@@ -7,6 +7,8 @@ Please note a self-signed server certificate is used.
 
 ## Index
 ### Campaign
+- [GET https://\<URI>/campaigns](#getcampaigns)
+- [POST https://\<URI>/campaigns](#postcampaigns)
 - [GET https://\<URI>/campaigns](#test)
 
 Example
