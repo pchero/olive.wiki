@@ -2,6 +2,7 @@
 ![Basic concept](http://pchero21.com/wp-content/uploads/2015/05/olive_concept.png)
 
 ## Campaign
+Campaign.
 <pre>
     -- identity
     uuid        varchar(255)    unique,
@@ -30,6 +31,7 @@
 </pre>
 
 ## Agent
+When customer answered to call, then call will be transferred to agent.
 <pre>
     -- information
     id                  varchar(255)    not null unique,    -- login id
@@ -51,6 +53,7 @@
 </pre>
 
 ## Plan
+Dial strategy. 
 <pre>
     -- identity
     uuid        varchar(255) unique not null, 
@@ -89,6 +92,7 @@
 </pre>
 
 ## Dial list
+Customer list.
 <pre>
     -- identity
     uuid        varchar(255)    unique,     -- dl uuid
