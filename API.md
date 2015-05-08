@@ -25,6 +25,8 @@ Please note a self-signed server certificate is used.
 - [DELETE https://\<URI>/agents/\<agent_id>](#delete-httpsuriagentsagent_id)
 
 ### [Plan](#httpsuriplans)
+- [GET https://\<URI>/plans/\<plan_uuid>](#get-httpsuriplansplans_uuid)
+- [POST https://\<URI>/plans/\<plan_uuid>](#post-httpsuriplansplans_uuid)
 
 ### [SpecifiedPlan](#httpsuriplansplan_uuid)
 
@@ -37,6 +39,8 @@ Please note a self-signed server certificate is used.
 ### [Peer](#httpsuripeers)
 
 ### [Specified peer](#httpsuripeerspeer_name)
+
+### [Dialing](#httpsuridialings)
 
 Example
 
