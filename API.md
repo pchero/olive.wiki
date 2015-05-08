@@ -335,6 +335,16 @@ Delete dial-list
 
 #### Example
 
+### PUT https://\<URI>/dial-lists/\<dial_list_uuid>
+#### Description
+Update dial-list.
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
 # https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>
 ### GET https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>
 #### Description
