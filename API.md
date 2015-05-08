@@ -30,7 +30,7 @@ Please note a self-signed server certificate is used.
 
 ### [Dial-lists](#httpsuridial-lists)
 
-### [Specified Dial-lists](#httpuridial-listsdial_list_uuid)
+### [Specified Dial-lists](#httpsuridial-listsdial_list_uuid)
 
 
 Example
