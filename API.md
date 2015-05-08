@@ -19,6 +19,12 @@ Please note a self-signed server certificate is used.
 - [GET https://\<URI>/agents](#get-httpsuriagents)
 - [POST https://\<URI>/agents](#post-httpsuriagents)
 
+### [Specified Agent](#httpsuriagentsagent_id)
+- [GET https://\<URI>/agents/\/<agent_id>](#get-httpsuriagentsagent_id)
+- [POST https://\<URI>/agents/\/<agent_id>](#post-httpsuriagentsagent_id)
+- [DELETE https://\<URI>/agents/\/<agent_id>](#delete-httpsuriagentsagent_id)
+
+
 Example
 
 `curl -k -v -X GET -u <user>:<password> https://hostname:port/campaigns`
