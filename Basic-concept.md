@@ -189,12 +189,12 @@ Customer list.
     tr_chan_unique_id  varchar(255),    -- trying transfer chan unique id.
     
     -- dial result
-    res_dial                varchar(255),   -- dial result(answer, no_answer, ...)\n"
-    res_answer              varchar(255),   -- AMD result.(AMDSTATUS)\n"
-    res_answer_detail       varchar(255),   -- AMD result detail.(AMDCAUSE)\n"
-    res_hangup              varchar(255),   -- hangup code.\n"
-    res_hangup_detail       varchar(255),   -- hangup detail.\n"
-    res_tr_dial             varchar(255),   -- transferred dial result(answer, no_answer, ...)\n"
-    res_tr_hangup           varchar(255),   -- hangup code.\n"
-    res_tr_hangup_detail    varchar(255),   -- hangup detail.\n"
+    res_dial                varchar(255),   -- dial result(answer, no_answer, ...)
+    res_answer              varchar(255),   -- AMD result.(AMDSTATUS)
+    res_answer_detail       varchar(255),   -- AMD result detail.(AMDCAUSE)
+    res_hangup              varchar(255),   -- hangup code.
+    res_hangup_detail       varchar(255),   -- hangup detail.
+    res_tr_dial             varchar(255),   -- transferred dial result(answer, no_answer, ...)
+    res_tr_hangup           varchar(255),   -- hangup code.
+    res_tr_hangup_detail    varchar(255),   -- hangup detail.
 </pre>
