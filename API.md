@@ -34,7 +34,9 @@ Please note a self-signed server certificate is used.
 
 ### [Dial info](#httpsuridial-listsdial_list_uuiddl_uuid)
 
-###
+### [Peer](#httpsuripeers)
+
+### [Specified peer](#httpsuripeerspeer_name)
 
 Example
 
