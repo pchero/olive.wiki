@@ -32,6 +32,9 @@ Please note a self-signed server certificate is used.
 
 ### [Specified Dial-lists](#httpsuridial-listsdial_list_uuid)
 
+### [Dial info](#httpsuridial-listsdial_list_uuiddl_uuid)
+
+###
 
 Example
 
