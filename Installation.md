@@ -7,8 +7,13 @@
 
 # Install olive
 ## Requires
+#### zeromq
+- Upper than zeromq-3.2.5
+- http://zeromq.org
+
 #### libevent2
-- http://libevent.org/
+- Upper than libevent-2.0.21
+- http://libevent.org
 
 #### libevhtp
 - Upper than libevhtp-1.2
@@ -20,6 +25,9 @@
 
 #### mysql
 - Upper than mysql-server-5.6
+
+#### logstash
+- http://logstash.net
 
 ## Install
 #### Database
