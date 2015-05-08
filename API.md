@@ -43,12 +43,21 @@ Please note a self-signed server certificate is used.
 - [DELETE https://\<URI>/dial-lists/\<dial_list_uuid>](#delete-httpsuridial-listsdial_list_uuid)
 
 ### [Dial info](#httpsuridial-listsdial_list_uuiddl_uuid)
+- [GET https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>](#get-httpsuridial-listsdial_list_uuiddl_uuid)
+- [POST https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>](#post-httpsuridial-listsdial_list_uuiddl_uuid)
+- [DELETE https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>](#delete-httpsuridial-listsdial_list_uuiddl_uuid)
 
 ### [Peer](#httpsuripeers)
+- [GET https://\<URI>/peers](#get-httpsuripeers)
+- [POST https://\<URI>/peers](#post-httpsuripeers)
 
 ### [Specified peer](#httpsuripeerspeer_name)
+- [GET https://\<URI>/peers/\<peer_name>](#get-httpsuripeerspeer_name)
+- [POST https://\<URI>/peers/\<peer_name>](#post-httpsuripeerspeer_name)
+- [DELETE https://\<URI>/peers/\<peer_name>](#delete-httpsuripeerspeer_name)
 
 ### [Dialing](#httpsuridialings)
+- [GET https://\<URI>/dialings](#get-httpsuridialings)
 
 Example
 
