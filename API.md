@@ -10,7 +10,7 @@ Please note a self-signed server certificate is used.
 - [GET https://\<URI>/campaigns](#get-httpsuricampaigns)
 - [POST https://\<URI>/campaigns](#post-httpsuricampaigns)
 
-### [https://\<URI>/campaigns/\<campaign_uuid>](#httpsuricampaignscampaign_uuid)
+### [https://\<URI>/campaigns/\<campaign_uuid>](#httpsuricampaignscampaign_uuid-1)
 
 Example
 
