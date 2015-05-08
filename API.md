@@ -3,8 +3,6 @@
 All operations must be authenticated user access.
 Please note a self-signed server certificate is used.
 
-### for olive-0.0.1
-
 ## Index
 ### [Campaiagn](#httpsuricampaigns)
 - [GET https://\<URI>/campaigns](#get-httpsuricampaigns)
