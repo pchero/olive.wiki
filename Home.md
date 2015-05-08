@@ -1,8 +1,8 @@
-Welcome to the olive wiki!
+**Welcome to the olive wiki!**
 
-Olive is Asterisk based outbound solution.
+**Olive is Asterisk based outbound solution.**
 
-To get more detail info, see below sections.
+**To get more detail info, see below sections.**
 
 [API](https://github.com/pchero/olive/wiki/API)
 
