@@ -277,8 +277,8 @@ Create new dial-lists.
 
 #### Example
 
-# https://\<URI>/dial-lists/\<dial-list-uuid>
-### GET https://\<URI>/dial-lists/\<dial-list-uuid>
+# https://\<URI>/dial-lists/\<dial_list_uuid>
+### GET https://\<URI>/dial-lists/\<dial_list_uuid>
 #### Description
 Get all dial-list of dial-lists.
 
@@ -288,7 +288,7 @@ Get all dial-list of dial-lists.
 
 #### Example
 
-### POST https://\<URI>/dial-lists/\<dial-list-uuid>
+### POST https://\<URI>/dial-lists/\<dial_list_uuid>
 #### Description
 Create(Add) new dial-list
 
@@ -298,7 +298,7 @@ Create(Add) new dial-list
 
 #### Example
 
-### DELETE https://\<URI>/dial-lists/\<dial-list-uuid>
+### DELETE https://\<URI>/dial-lists/\<dial_list_uuid>
 #### Description
 Delete dial-list
 
@@ -308,8 +308,8 @@ Delete dial-list
 
 #### Example
 
-# https://\<URI>/dial-lists/\<dial-list-uuid>/\<dl-uuid>
-### GET https://\<URI>/dial-lists/\<dial-list-uuid>/\<dl-uuid>
+# https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>
+### GET https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>
 #### Description
 Get dl(dial info) info
 
@@ -319,7 +319,7 @@ Get dl(dial info) info
 
 #### Example
 
-### DELETE https://\<URI>/dial-lists/\<dial-list-uuid>/\<dl-uuid>
+### DELETE https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>
 #### Description
 Delete dl(dial info) info
 
@@ -329,7 +329,7 @@ Delete dl(dial info) info
 
 #### Example
 
-### PUT https://\<URI>/dial-lists/\<dial-list-uuid>/\<dl-uuid>
+### PUT https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>
 #### Description
 Update dl(dial info) info
 
