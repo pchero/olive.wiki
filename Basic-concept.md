@@ -185,7 +185,7 @@ Customer list.
     
     -- transfer info
     tr_trycnt          int,             -- transfer try count.
-    tr_agent_id      varchar(255),    -- transfered agent.
+    tr_agent_id        varchar(255),    -- transfered agent.
     tr_chan_unique_id  varchar(255),    -- trying transfer chan unique id.
     
     -- dial result
