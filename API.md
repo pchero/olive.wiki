@@ -207,6 +207,13 @@ Get specified agent info.
 #### Returns
 
 #### Example
+<pre>
+curl -k -X GET -u admin:1234 https://localhost:8081/agents/sample_04
+</pre>
+
+<pre>
+{"result": 1, "message": {"id": "sample_04", "status": "logout", "desc_admin": "null", "password": "1234", "create_agent_id": "admin", "tm_delete": null, "name": "Sample user", "desc_user": "Just sample user", "update_agent_id": null, "tm_info_update": null, "tm_status_update": null, "tm_create": null}, "timestamp": "2015-05-09T20:34:20.118472890Z"}
+</pre>
 
 ## PUT https://\<URI>/agents/\<agent_id>
 #### Description
@@ -217,6 +224,13 @@ Update specified agent info.
 #### Returns
 
 #### Example
+<pre>
+curl -k -X PUT -u admin:1234 https://localhost:8081/agents/sample_04 -d '{"status": "ready", "desc_user":"Good"}'
+</pre>
+
+<pre>
+{"result": 1, "message": {"id": "sample_04", "status": "ready", "desc_admin": "null", "password": "1234", "create_agent_id": "admin", "tm_delete": null, "name": "Sample user", "desc_user": "Good", "update_agent_id": "admin", "tm_info_update": null, "tm_status_update": null, "tm_create": null}, "timestamp": "2015-05-09T20:40:26.281272726Z"}
+</pre>
 
 ## DELETE https://\<URI>/agents/\<agent_id>
 #### Description
@@ -227,6 +241,13 @@ Delete specified agent info.
 #### Returns
 
 #### Example
+<pre>
+curl -k -X DELETE -u admin:1234 https://localhost:8081/agents/sample_01
+</pre>
+
+<pre>
+{"result": 1, "message": null, "timestamp": "2015-05-09T21:09:39.797760687Z"}
+</pre>
 
 # https://\<URI>/plans
 ## GET https://\<URI>/plans
