@@ -364,8 +364,29 @@ Update dial-list.
 
 #### Example
 
-# https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>
-## GET https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>
+# https://\<URI>/dls/\<dial_list_uuid>
+## GET https://\<URI>/dls/\<dial_list_uuid>
+#### Description
+Get all dl(dial info) info
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+## POST https://\<URI>/dls/\<dial_list_uuid>
+#### Description
+Create and add dl(dial info) info
+
+#### Parameters
+
+#### Returns
+
+#### Example
+
+# https://\<URI>/dls/\<dial_list_uuid>/\<dl_uuid>
+## GET https://\<URI>/dls/\<dial_list_uuid>/\<dl_uuid>
 #### Description
 Get dl(dial info) info
 
@@ -375,7 +396,7 @@ Get dl(dial info) info
 
 #### Example
 
-## DELETE https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>
+## DELETE https://\<URI>/dls/\<dial_list_uuid>/\<dl_uuid>
 #### Description
 Delete dl(dial info) info
 
@@ -385,7 +406,7 @@ Delete dl(dial info) info
 
 #### Example
 
-## PUT https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>
+## PUT https://\<URI>/dls/\<dial_list_uuid>/\<dl_uuid>
 #### Description
 Update dl(dial info) info
 
@@ -394,7 +415,6 @@ Update dl(dial info) info
 #### Returns
 
 #### Example
-
 
 # https://\<URI>/peers
 ## GET https://\<URI>/peers
