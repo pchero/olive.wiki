@@ -7,12 +7,24 @@
 - [Result](#result)
 
 ## Concept
-To makes call, olive need 3 resources.
-Agent, Dial list, Plan.
+#### 5W1H principle.
+Olive has a 5W1H principle.
+- Campaign : Determine why make a call.(Why we make a call)
+- Agent : Determine who get a call after answer.(Who makes a call)
+- Dial list : Determine where/what call heading for.(Where this call heading for using what)
+- Plan : Determine how/when to make a call.(How to make a call and when we make a call)
+
+#### Resource
+- Olive manage 1 main resource - Campaign.
+- Olive consider there are 3 sub resources.
+- Olive checks 1 main resource and 3 sub resources. If available all of them, then it makes a call.
+
 ![Basic concept](http://pchero21.com/wp-content/uploads/2015/05/olive_concept.png)
 
 ## Campaign
 Campaign.
+- Set agent group, plan, dial list, trunk info.
+
 <pre>
     -- identity
     uuid        varchar(255)    unique,
@@ -43,6 +55,7 @@ Campaign.
 ## Agent
 When customer answered to call, then call will be transferred to agent.
 - Agent status management(busy, logoff, ready, not-ready, after call work)
+
 <pre>
     -- information
     id                  varchar(255)    not null unique,    -- login id
@@ -69,6 +82,7 @@ Dial strategy. Determine which dial info would be dialling.
 - Answer handle.
 - Dial mode(power, predictive, desktop, sms, ...)
 - Move to next campaign
+
 <pre>
     -- identity
     uuid        varchar(255) unique not null, 
@@ -110,6 +124,7 @@ Dial strategy. Determine which dial info would be dialling.
 Customer list.
 - Dial numbers.
 - UUI info.
+
 <pre>
     -- identity
     uuid        varchar(255)    unique,     -- dl uuid
@@ -166,6 +181,7 @@ Dial result info.
 - Whom(customer dial number info)
 - how(Campaign, Plan info)
 - who(transferred agent info-if transferred)
+
 <pre>
 -- campaign dial result table.
     -- identity
