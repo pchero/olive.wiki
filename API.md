@@ -42,9 +42,9 @@ Please note a self-signed server certificate is used.
 - [DELETE https://\<URI>/dial-lists/\<dial_list_uuid>](#delete-httpsuridial-listsdial_list_uuid)
 
 ### [Dial info](#httpsuridial-listsdial_list_uuiddl_uuid)
-- [GET https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>](#get-httpsuridial-listsdial_list_uuiddl_uuid)
-- [PUT https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>](#put-httpsuridial-listsdial_list_uuiddl_uuid)
-- [DELETE https://\<URI>/dial-lists/\<dial_list_uuid>/\<dl_uuid>](#delete-httpsuridial-listsdial_list_uuiddl_uuid)
+- [GET https://\<URI>/dls/\<dial_list_uuid>/\<dl_uuid>](#get-httpsuridlsdial_list_uuiddl_uuid)
+- [PUT https://\<URI>/dls/\<dial_list_uuid>/\<dl_uuid>](#put-httpsuridlsdial_list_uuiddl_uuid)
+- [DELETE https://\<URI>/dls/\<dial_list_uuid>/\<dl_uuid>](#delete-httpsuridlsdial_list_uuiddl_uuid)
 
 ### [Peer](#httpsuripeers)
 - [GET https://\<URI>/peers](#get-httpsuripeers)
