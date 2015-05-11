@@ -1,6 +1,9 @@
 **Welcome to the olive wiki!**
 
 **Olive is Asterisk based outbound solution.**
+- Strategy dialling.
+- Agent management.
+- Dial list management.
 
 **To get more detail info, see below sections.**
 
