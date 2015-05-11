@@ -42,6 +42,7 @@ Campaign.
 
 ## Agent
 When customer answered to call, then call will be transferred to agent.
+- Agent status management(busy, logoff, ready, not-ready, after call work)
 <pre>
     -- information
     id                  varchar(255)    not null unique,    -- login id
@@ -63,7 +64,11 @@ When customer answered to call, then call will be transferred to agent.
 </pre>
 
 ## Plan
-Dial strategy. 
+Dial strategy. Determine which dial info would be dialling.
+- UUI delivery
+- Answer handle.
+- Dial mode(power, predictive, desktop, sms, ...)
+- Move to next campaign
 <pre>
     -- identity
     uuid        varchar(255) unique not null, 
@@ -75,7 +80,7 @@ Dial strategy.
     dial_timeout    int default 30000,  -- no answer hangup timeout(30000 ms = 30 second)
     caller_id       varchar(255),       -- caller
     answer_handle   varchar(255),       -- answer handling.(all, human_only, human_possible)
-    dl_end_handle   varchar(255),       -- stratery when it running out dial list(keep_running, stop, next_campaign)
+    dl_end_handle   varchar(255),       -- strategy when it running out dial list(keep_running, stop, next_campaign)
     next_camp_uuid  varchar(255),       -- next campaign uuid. work only if dl_end_handle set to "next_campaign", (it will run after fisnish dl_list)
     retry_delay     varchar(255),       -- retry delaytime(ms)
     
@@ -103,6 +108,8 @@ Dial strategy.
 
 ## Dial list
 Customer list.
+- Dial numbers.
+- UUI info.
 <pre>
     -- identity
     uuid        varchar(255)    unique,     -- dl uuid
@@ -153,6 +160,12 @@ Customer list.
 
 
 ## Result
+Dial result info.
+- Result(dial result, answer result-voice/machine/not sure, transfer result)
+- When(timestamp for dialing/dial end)
+- Whom(customer dial number info)
+- how(Campaign, Plan info)
+- who(transferred agent info-if transferred)
 <pre>
 -- campaign dial result table.
     -- identity
