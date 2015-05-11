@@ -4,6 +4,7 @@
 - Strategy dialling.
 - Agent management.
 - Dial list management.
+- Dial result support.
 
 **To get more detail info, see below sections.**
 
