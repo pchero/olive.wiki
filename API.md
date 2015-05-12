@@ -259,6 +259,13 @@ Get list of all plans.
 #### Returns
 
 #### Example
+<pre>
+curl -X GET -k -u admin:1234 https://localhost:8081/plans
+</pre>
+
+<pre>
+{"result": 1, "message": [{"max_retry_cnt_2": 5, "dl_end_handle": null, "tm_update_property": null, "tm_create": null, "dial_mode": "predictive", "uuid": "plan-5ad6c7d8-535c-4cd3-b3e5-83ab420dcb56", "max_retry_cnt_3": 5, "max_retry_cnt_8": 5, "detail": null, "dial_timeout": 30000, "max_retry_cnt_5": 5, "create_agent_id": null, "name": "sample_plan", "caller_id": null, "answer_handle": "all", "tm_delete": null, "max_retry_cnt_1": 5, "retry_delay": null, "max_retry_cnt_7": 5, "delete_agent_id": null, "max_retry_cnt_4": 5, "update_property_agent_id": null, "max_retry_cnt_6": 5, "tm_update_status": null}], "timestamp": "2015-05-12T23:42:53.318974021Z"}
+</pre>
 
 ## POST https://\<URI>/plans
 #### Description
@@ -269,7 +276,13 @@ Create new plan.
 #### Returns
 
 #### Example
+<pre>
+curl -k -X POST -u admin:1234 https://localhost:8081/plans -d '{"name": "sample_plan_01", "dl_end_handle": null, "dial_mode": "predictive", "max_retry_cnt_1": 5, "max_retry_cnt_2": 5, "max_retry_cnt_3": 5, "max_retry_cnt_4": 5, "max_retry_cnt_5": 5, "max_retry_cnt_6": 5, "max_retry_cnt_7": 5, "max_retry_cnt_8": 5, "detail": null, "dial_timeout": 30000, "caller_id": null, "answer_handle": "all", "retry_delay": null}'
+</pre>
 
+<pre>
+{"result": 1, "message": {"max_retry_cnt_2": 5, "dl_end_handle": "null", "tm_update_property": null, "tm_create": "2015-05-12 23:48:13.655125", "dial_mode": "predictive", "uuid": "plan-2db75534-c836-4549-bfc1-1e16902253b0", "max_retry_cnt_3": 5, "max_retry_cnt_8": 5, "detail": "null", "dial_timeout": 30000, "max_retry_cnt_5": 5, "create_agent_id": "admin", "name": "sample_plan_01", "caller_id": "null", "answer_handle": "all", "tm_delete": null, "max_retry_cnt_1": 5, "retry_delay": "null", "max_retry_cnt_7": 5, "delete_agent_id": null, "max_retry_cnt_4": 5, "update_property_agent_id": "admin", "max_retry_cnt_6": 5, "tm_update_status": null}, "timestamp": "2015-05-12T23:48:13.685823855Z"}
+</pre>
 
 # https://\<URI>/plans/\<plan_uuid>
 ## GET https://\<URI>/plans/\<plan_uuid>
@@ -281,6 +294,13 @@ Get specified plan info
 #### Returns
 
 #### Example
+<pre>
+curl -k -X GET -u admin:1234 https://localhost:8081/plans/plan-2db75534-c836-4549-bfc1-1e16902253b0
+</pre>
+
+<pre>
+{"result": 1, "message": {"max_retry_cnt_2": 5, "dl_end_handle": "null", "tm_update_property": null, "tm_create": "2015-05-12 23:48:13.655125", "dial_mode": "predictive", "uuid": "plan-2db75534-c836-4549-bfc1-1e16902253b0", "max_retry_cnt_3": 5, "max_retry_cnt_8": 5, "detail": "null", "dial_timeout": 30000, "max_retry_cnt_5": 5, "create_agent_id": "admin", "name": "sample_plan_01", "caller_id": "null", "answer_handle": "all", "tm_delete": null, "max_retry_cnt_1": 5, "retry_delay": "null", "max_retry_cnt_7": 5, "delete_agent_id": null, "max_retry_cnt_4": 5, "update_property_agent_id": "admin", "max_retry_cnt_6": 5, "tm_update_status": null}, "timestamp": "2015-05-12T23:50:38.721518898Z"}
+</pre>
 
 ## PUT https://\<URI>/plans/\<plan_uuid>
 #### Description
@@ -291,6 +311,13 @@ Update specified plan info
 #### Returns
 
 #### Example
+<pre>
+curl -k -X PUT -u admin:1234 https://localhost:8081/plans/plan-2db75534-c836-4549-bfc1-1e16902253b0 -d '{"detail":"API test"}'
+</pre>
+
+<pre>
+{"result": 1, "message": {"max_retry_cnt_2": 5, "dl_end_handle": "null", "tm_update_property": "2015-05-12 23:52:50.162432", "tm_create": "2015-05-12 23:48:13.655125", "dial_mode": "predictive", "uuid": "plan-2db75534-c836-4549-bfc1-1e16902253b0", "max_retry_cnt_3": 5, "max_retry_cnt_8": 5, "detail": "API test", "dial_timeout": 30000, "max_retry_cnt_5": 5, "create_agent_id": "admin", "name": "sample_plan_01", "caller_id": "null", "answer_handle": "all", "tm_delete": null, "max_retry_cnt_1": 5, "retry_delay": "null", "max_retry_cnt_7": 5, "delete_agent_id": null, "max_retry_cnt_4": 5, "update_property_agent_id": "admin", "max_retry_cnt_6": 5, "tm_update_status": null}, "timestamp": "2015-05-12T23:52:50.208085931Z"}
+</pre>
 
 ## DELETE https://\<URI>/plans/\<plan_uuid>
 #### Description
@@ -301,6 +328,13 @@ Delete specified plan info
 #### Returns
 
 #### Example
+<pre>
+curl -k -X DELETE -u admin:1234 https://localhost:8081/plans/plan-2db75534-c836-4549-bfc1-1e16902253b0
+</pre>
+
+<pre>
+{"result": 1, "message": null, "timestamp": "2015-05-12T23:54:26.344159320Z"}
+</pre>
 
 # https://\<URI>/dial-lists
 ## GET https://\<URI>/dial-lists
