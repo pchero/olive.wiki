@@ -68,18 +68,24 @@ Dial result info.
 #### Predictive
 - Predict how many call will be answer or not answer.
 - Calculate automatically then make a call.
+- Working on it.
 
 #### Power
 - Make a call and play recorded message.
+- Not working yet.
 
 #### Sms
 - Send a sms messages.
+- Not working yet.
 
 #### Desktop
 - Get the answer from agent then make call to customer.
+- Not working yet.
 
 #### Email
 - Send a email.
+- Not working yet.
 
 #### Fax
 - Send a fax.
+- Not working yet.
