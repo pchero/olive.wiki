@@ -21,10 +21,10 @@
 ## Concept
 #### Principle
 Olive has a 5W1H principle.
-- Campaign : Determine why make a call.(Why makes a call)
-- Agent : Determine who get a call after answer.(Who makes a call)
-- Dial list : Determine where/what call heading for.(Where this call heading for using what)
-- Plan : Determine how/when to make a call.(How to make a call and when we make a call)
+- Campaign : Determine why make a call.(Why)
+- Agent : Determine who get a call after answer.(Who)
+- Dial list : Determine where/what call heading for.(Where/What)
+- Plan : Determine how/when to make a call.(How/When)
 
 #### Resource
 - Olive manage 1 main resource - Campaign.
