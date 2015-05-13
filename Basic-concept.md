@@ -1,11 +1,22 @@
 ## Index
 #### [Concept](#concept)
 - [Principle](#principle)
+- [Resource](#resource)
+
+#### [Resources](#resources)
 - [Campaign](#campaign)
 - [Plan](#plan)
 - [Agent](#agent)
 - [Dial list](#dial-list)
 - [Result](#result)
+
+#### [Dial mode](#dial_mode)
+- [Predictive](#predictive)
+- [Power](#power)
+- [Sms](#sms)
+- [Desktop](#desktop)
+- [Email](#email)
+- [Fax](#fax)
 
 ## Concept
 #### Principle
@@ -67,8 +78,8 @@ Dial result info.
 #### Desktop
 - Get the answer from agent then make call to customer.
 
-#### email
+#### Email
 - Send a email.
 
-#### fax
+#### Fax
 - Send a fax.
