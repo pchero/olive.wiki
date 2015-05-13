@@ -1,6 +1,6 @@
 ## Index
 #### [Concept](#concept)
-- [Principle](#Principle)
+- [Principle](#principle)
 - [Campaign](#campaign)
 - [Plan](#plan)
 - [Agent](#agent)
