@@ -68,7 +68,7 @@ Dial result info.
 #### Predictive
 - Predict how many call will be answer or not answer.
 - Calculate automatically then make a call.
-- Working on it.
+- Developing.
 
 #### Power
 - Make a call and play recorded message.
