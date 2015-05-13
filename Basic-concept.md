@@ -21,32 +21,53 @@ Olive has a 5W1H principle.
 
 ![Basic concept](http://pchero21.com/wp-content/uploads/2015/05/olive_concept.png)
 
-## Campaign
+## Resources
+#### Campaign
 - Set agent group, plan, dial list.
 - Move to next campaign
 
-## Agent
+#### Agent
 When customer answered to call, then call will be transferred to agent.
 - Agent status management(busy, logoff, ready, not-ready, after call work)
 
-## Plan
+#### Plan
 Dial strategy. Determine which dial info would be dialling.
-- UUI delivery
-- Answer handle.
+- UUI delivery.(Determine which X-header will be used)
+- Answer handle.(Determine what kind of voice answer handle. -human, machine, not sure)
 - Dial mode(power, predictive, desktop, sms, ...)
 - Determine which dial number would be used.
 - Determine how many diallings. (Service level)
 - Determine which trunk will be used.
 
-## Dial list
+#### Dial list
 Customer list.
 - Dial numbers.
 - UUI info.
 
-## Result
+#### Result
 Dial result info.
 - Result(dial result, answer result-voice/machine/not sure, transfer result)
 - When(timestamp for dialing/dial end)
 - Whom(customer dial number info)
 - how(Campaign, Plan info)
 - who(transferred agent info-if transferred)
+
+## Dial mode
+#### Predictive
+- Predict how many call will be answer or not answer.
+- Calculate automatically then make a call.
+
+#### Power
+- Make a call and play recorded message.
+
+#### Sms
+- Send a sms messages.
+
+#### Desktop
+- Get the answer from agent then make call to customer.
+
+#### email
+- Send a email.
+
+#### fax
+- Send a fax.
