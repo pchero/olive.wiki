@@ -1,5 +1,6 @@
 ## Index
-- [Concept](#concept)
+#### [Concept](#concept)
+- [Principle](#Principle)
 - [Campaign](#campaign)
 - [Plan](#plan)
 - [Agent](#agent)
@@ -7,7 +8,7 @@
 - [Result](#result)
 
 ## Concept
-#### 5W1H principle
+#### Principle
 Olive has a 5W1H principle.
 - Campaign : Determine why make a call.(Why makes a call)
 - Agent : Determine who get a call after answer.(Who makes a call)
