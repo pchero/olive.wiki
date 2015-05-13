@@ -7,9 +7,9 @@
 - [Result](#result)
 
 ## Concept
-#### 5W1H principle.
+#### 5W1H principle
 Olive has a 5W1H principle.
-- Campaign : Determine why make a call.(Why we make a call)
+- Campaign : Determine why make a call.(Why makes a call)
 - Agent : Determine who get a call after answer.(Who makes a call)
 - Dial list : Determine where/what call heading for.(Where this call heading for using what)
 - Plan : Determine how/when to make a call.(How to make a call and when we make a call)
@@ -22,8 +22,8 @@ Olive has a 5W1H principle.
 ![Basic concept](http://pchero21.com/wp-content/uploads/2015/05/olive_concept.png)
 
 ## Campaign
-Campaign.
-- Set agent group, plan, dial list, trunk info.
+- Set agent group, plan, dial list.
+- Move to next campaign
 
 ## Agent
 When customer answered to call, then call will be transferred to agent.
@@ -34,7 +34,9 @@ Dial strategy. Determine which dial info would be dialling.
 - UUI delivery
 - Answer handle.
 - Dial mode(power, predictive, desktop, sms, ...)
-- Move to next campaign
+- Determine which dial number would be used.
+- Determine how many diallings. (Service level)
+- Determine which trunk will be used.
 
 ## Dial list
 Customer list.
