@@ -41,6 +41,8 @@ Olive has a 5W1H principle.
 #### Agent
 When customer answered to call, then call will be transferred to agent.
 - Agent status management(busy, logoff, ready, not-ready, after call work)
+![](https://drive.google.com/file/d/0B53uLeVRURB2aHk0eFMwU3BGeDg/view?usp=sharing)
+
 
 #### Plan
 Dial strategy. Determine which dial info would be dialling.
