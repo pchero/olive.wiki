@@ -26,6 +26,9 @@
 #### mysql
 - Upper than mysql-server-5.6
 
+#### libmysqlclient
+- Upper than libmysqlclient18
+
 #### logstash
 - http://logstash.net
 
