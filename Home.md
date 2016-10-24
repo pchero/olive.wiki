@@ -1,13 +1,17 @@
 **Welcome to the olive wiki!**
 
-== WARNING ==
+**IMPORTANT**
+
+**IMPORTANT**
+
+**IMPORTANT**
+
 This project has been moved to below.
 
 https://github.com/pchero/asterisk-outbound
 
 
-===============================================
-
+-----------------------------------------------
 **Olive is Asterisk based outbound solution.**
 - Intelligent strategy automatic dialling.
 - Agent management.
