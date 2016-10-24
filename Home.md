@@ -2,11 +2,7 @@
 
 **IMPORTANT**
 
-**IMPORTANT**
-
-**IMPORTANT**
-
-This project has been moved to below.
+This project is no longer maintain. If you looking for some outbound module for the asterisk, please consider below project. Much more powerful and lighter!
 
 https://github.com/pchero/asterisk-outbound
 
